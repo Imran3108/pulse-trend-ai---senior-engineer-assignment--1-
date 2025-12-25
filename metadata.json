@@ -1,0 +1,5 @@
+{
+  "name": "Pulse Trend AI - Senior Engineer Assignment",
+  "description": "An AI-powered trend analysis platform that processes Google Play Store reviews using Agentic AI to extract topics, deduplicate similar categories, and visualize issue trends over a 30-day period.",
+  "requestFramePermissions": []
+}
